@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlmodel
+sqlalchemy
+requests
+python-dotenv
+PyJWT
+passlib[bcrypt] 
+pydantic[email]
+alembic
+httpx
+pytest

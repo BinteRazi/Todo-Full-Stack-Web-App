@@ -1,0 +1,40 @@
+# Spec-Kit Plus Configuration
+
+project:
+  name: "The Evolution of Todo - Phase II"
+  version: "2.0.0"
+  description: "Full-Stack Web Application with AI Sub-Agent"
+
+specification:
+  directory: "specs"
+  template: ".specify/templates/spec-template.md"
+
+development:
+  frontend:
+    framework: "Next.js 16+"
+    language: "TypeScript"
+    styling: "Tailwind CSS"
+  backend:
+    framework: "FastAPI"
+    language: "Python 3.13+"
+    orm: "SQLModel"
+    database: "Neon PostgreSQL"
+  ai:
+    provider: "Qwen API"
+    capabilities: "Natural language processing with tool calling"
+
+authentication:
+  system: "Better Auth"
+  method: "JWT"
+  shared_secret: "BETTER_AUTH_SECRET"
+
+architecture:
+  structure: "Monorepo"
+  frontend_path: "frontend"
+  backend_path: "backend"
+  specs_path: "specs"
+
+workflow:
+  type: "Agentic"
+  ai_assistant: "Qwen"
+  automation_level: "High"
